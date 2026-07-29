@@ -1,6 +1,6 @@
-# Kellogg Onboarding Guide
+# Jugaadh at Kellogg
 
-An AI-enabled onboarding resource designed to help incoming Kellogg MBA students navigate academics, recruiting, clubs, housing, and campus life.
+AI-powered knowledge platform helping incoming Kellogg MBA students navigate recruiting, academics, housing, immigration, and campus life.
 
 ## Project Overview
 
