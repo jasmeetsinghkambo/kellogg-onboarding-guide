@@ -3,6 +3,9 @@
 An AI-powered onboarding and knowledge platform helping incoming Kellogg MBA students navigate recruiting, academics, housing, immigration, and campus life through curated, searchable, and practical guidance.
 
 The platform was originally developed as **Jugaadh at Kellogg** to help incoming students navigate the hidden curriculum of the MBA experience.
+## Product Preview
+
+![Kellogg Onboarding Guide homepage](homepage.png)
 
 ## Overview
 
